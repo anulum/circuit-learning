@@ -16,7 +16,7 @@
   "tooling_python": {
     "actual_version": "3.13.16",
     "design_baseline": "3.13",
-    "development_lock_sha256": "76d18096f0eb97e7315dc373a2e1de5dff9ef42a0f6a26a8cb0a0e8d304a2d00",
+    "development_lock_sha256": "93bf33f5742f7acb1f18b028be45e0ec0158b403128d87d2846a44daa2e74251",
     "supported_range": ">=3.13.16,<3.14"
   },
   "validation_profile": {
