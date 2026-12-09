@@ -20,6 +20,7 @@ CIRCUIT-LEARNING — repository foundation
 [![License: AGPL v3](https://img.shields.io/badge/License-AGPL_v3-blue.svg)](https://www.gnu.org/licenses/agpl-3.0)
 [![REUSE status](https://api.reuse.software/badge/github.com/anulum/circuit-learning)](https://api.reuse.software/info/github.com/anulum/circuit-learning)
 [![OpenSSF Best Practices](https://www.bestpractices.dev/projects/17585/badge)](https://www.bestpractices.dev/projects/17585)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24984396.svg)](https://doi.org/10.5281/zenodo.24984396)
 
 **Two different repositories.** Circuit Learning is the learning application of the circuit design process. It is built on DIRECTOR-AI and decides how models that help design circuits are studied, graded, promoted and rolled back. It is not SC-NC Learn, which trains spiking networks on chip.
 
@@ -103,7 +104,7 @@ A model baseline, when one is present, is a separate arm.
 Read [Architecture](ARCHITECTURE.md), [support](SUPPORT.md), [security reporting](SECURITY.md) and [citation metadata](CITATION.cff).
 
 **Not claimed:**
-- a hosted service, released package or DOI;
+- a hosted service or released package;
 - a trained model, a performed study or a benchmark result.
 
 ## Licence
