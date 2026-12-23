@@ -23,6 +23,7 @@ Foundation qualification is in progress.
 ## Future model and study inputs
 
 **Supplied data, with no authority.** Models, weights, bundles, study terms, training sources and operator context are supplied data. They grant no authority to:
+
 - train;
 - promote;
 - bind a slot;

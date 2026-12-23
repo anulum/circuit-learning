@@ -32,33 +32,37 @@ Foundation qualification is in progress.
 ## Grading rules
 
 - **No model grades itself.**
-- **The candidate is boxed in.** It writes only the files its task declares. The grader's files are read-only inside its pinned container.
-- **A golden reference means formal equivalence decides.** A testbench is then only a pre-filter. The verdict states its proof mode:
-  - **"equivalent"** only after an unbounded proof;
-  - **"equivalent up to depth k"** after a bounded one;
-  - **"not equivalent"** with a counterexample.
-- **Mutation adequacy.** A simulation or property bundle states its mutation score, with a one-sided lower confidence bound, for a declared mix of mutation operators, measured on a separate seeded set after the bundle is frozen. Its claim covers that mix only.
-- **Analogue yield claims.** A claim for analogue circuits states, for each process corner:
-  - the sample size;
-  - the estimator;
-  - a one-sided confidence lower bound.
 
-  With zero failures, a claim that at least 99.865 % of circuits pass (the one-sided three-sigma level) needs at least 2,218 independent passing samples at 95 % one-sided confidence. With weighted or importance sampling, the bound uses the effective sample size. A claim across several corners holds only if it holds at every corner.
+- **The candidate is boxed in.** It writes only the files its task declares. The grader's files are read-only inside its pinned container.
+
+- **A golden reference means formal equivalence decides.** A testbench is then only a pre-filter. The verdict states its proof mode:
+    - **"equivalent"** only after an unbounded proof;
+    - **"equivalent up to depth k"** after a bounded one;
+    - **"not equivalent"** with a counterexample.
+
+- **Mutation adequacy.** A simulation or property bundle states its mutation score, with a one-sided lower confidence bound, for a declared mix of mutation operators, measured on a separate seeded set after the bundle is frozen. Its claim covers that mix only.
+
+- **Analogue yield claims.** A claim for analogue circuits states, for each process corner:
+    - the sample size;
+    - the estimator;
+    - a one-sided confidence lower bound.
+
+    With zero failures, a claim that at least 99.865 % of circuits pass (the one-sided three-sigma level) needs at least 2,218 independent passing samples at 95 % one-sided confidence. With weighted or importance sampling, the bound uses the effective sample size. A claim across several corners holds only if it holds at every corner.
 
 ## Study and release rules
 
 - **Exactly one reference per study.** A comparison with a second no-model path is a second study.
 - **Human references.**
-  - A recorded human reference declares its participants, its pairing and its aggregation before the freeze.
-  - Participants take part by consent.
-  - Participants are kept away from any later model-visible use of the sealed items.
+    - A recorded human reference declares its participants, its pairing and its aggregation before the freeze.
+    - Participants take part by consent.
+    - Participants are kept away from any later model-visible use of the sealed items.
 - **The poisoning screen.**
-  - Its detection claim covers only the poison families planted, on a planted set fixed before its threshold is tuned.
-  - Its false-positive rate is reported with an upper confidence bound measured on a declared clean reference set, and the share of excluded items is reported for each source.
+    - Its detection claim covers only the poison families planted, on a planted set fixed before its threshold is tuned.
+    - Its false-positive rate is reported with an upper confidence bound measured on a declared clean reference set, and the share of excluded items is reported for each source.
 - **Public comparisons.** A comparison with a model whose pretraining corpus is not disclosed carries a contamination caveat. This includes every hosted model.
 - **Withdrawn training sources.**
-  - A source withdrawn after use follows its data lineage to every derived dataset and model.
-  - The closed set of causes includes a newly added text-and-data-mining reservation.
+    - A source withdrawn after use follows its data lineage to every derived dataset and model.
+    - The closed set of causes includes a newly added text-and-data-mining reservation.
 - **On-chip adaptation.** A deployment that adapts its own weights in the field declares an adaptation envelope beside its promoted envelope.
 
 ## Planned record schemas

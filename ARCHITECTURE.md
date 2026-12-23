@@ -13,12 +13,14 @@ CIRCUIT-LEARNING — repository foundation
 ## Current executable surface
 
 The checkout contains:
+
 - repository validation tooling;
 - dedicated tests;
 - workflow definitions;
 - native documentation.
 
 **Not implemented:**
+
 - the inventory generator;
 - grader bundles;
 - study templates;
@@ -62,6 +64,7 @@ The metadata keeps domain capabilities, claims and qualified formats empty.
 **What decides a verdict:** a verifier or a person.
 
 **Hosted models:**
+
 - **A retired or changed model** loses its qualification at once, and its operations fall back to their no-model path.
 - **What it is sent:** never more than the data class that role's egress ceiling allows.
 

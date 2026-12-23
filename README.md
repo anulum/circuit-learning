@@ -31,12 +31,14 @@ Circuit Learning is part of the **SC Neuromorphic Computing Systems** group (SC-
 </p>
 
 **What this project is not:**
+
 - It trains nothing itself.
 - It is never a sign-off verifier.
 
 **What this checkout holds:** repository validation tooling and documentation only. Full foundation qualification is in progress.
 
 **What does not exist yet:**
+
 - a model inventory;
 - a grader bundle;
 - a study;
@@ -61,11 +63,13 @@ No training, study or promotion has been run.
 **What it reads as records:** prototype runs, partitions and host bindings from Circuit Prototyping, and the other repositories' operation profiles.
 
 **Who else is involved:**
+
 - DIRECTOR-AI trains and promotes models.
 - Held-out bundles and operator context stay in REMANENTIA custody.
 - Experiment Ledger and Neuro Evidence Bench receive study records through their registered interfaces.
 
 **The no-model rule.**
+
 - Every operation has a no-model path.
 - An operation with no promoted model is listed as deterministic only, so the platform is complete without any model.
 - An AI step with no context record does not run.
@@ -73,6 +77,7 @@ No training, study or promotion has been run.
 ## Current tooling
 
 **What the repository controls inspect:**
+
 - metadata and source attribution;
 - workflows and dependency alignment;
 - native documentation and the inventory;
@@ -81,12 +86,14 @@ No training, study or promotion has been run.
 **What the metadata declares:** architecture-only maturity, with empty domain capability and claim inventories.
 
 **How to run them:**
+
 - Use the exact environment in [Contributing](CONTRIBUTING.md).
 - See [Validation](VALIDATION.md) for the scope.
 
 ## Intended evidence
 
 A study compares one candidate with one deterministic reference, on the same sealed items in the same look. The reference is one of:
+
 - a deterministic tool;
 - a generator or high-level synthesis flow;
 - a recorded human procedure.
@@ -104,6 +111,7 @@ A model baseline, when one is present, is a separate arm.
 Read [Architecture](ARCHITECTURE.md), [support](SUPPORT.md), [security reporting](SECURITY.md) and [citation metadata](CITATION.cff).
 
 **Not claimed:**
+
 - a hosted service or released package;
 - a trained model, a performed study or a benchmark result.
 
@@ -137,6 +145,7 @@ Source is licensed under [AGPL-3.0-or-later](LICENSE). A commercial licence is a
 </p>
 
 ## Text and data mining reservation
+
 The rightsholder, Miroslav Šotek (ANULUM), expressly reserves the use of the
 works in this repository for text and data mining, including the collection of
 this content for, and its use in, training, fine-tuning or evaluating machine

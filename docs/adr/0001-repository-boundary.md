@@ -13,6 +13,7 @@ CIRCUIT-LEARNING — repository foundation
 ## Context
 
 A model that helps design circuits is useful only when its help is measured against a deterministic path on sealed items. Three things defeat that measurement:
+
 - held-out items reaching training;
 - a model shaping its own grade;
 - an unpinned hosted model changing silently.
@@ -22,6 +23,7 @@ On-chip learning in spiking hardware is a different subject with a different own
 ## Decision
 
 **What Circuit Learning owns:**
+
 - the process model inventory;
 - the grader bundle specifications;
 - the learning study templates;
@@ -45,6 +47,7 @@ On-chip learning in spiking hardware is a different subject with a different own
 **What it cannot qualify:** models, studies or promotions that are absent.
 
 **What domain support requires:**
+
 - a generated inventory checked in CI;
 - sealed held-out bundles in which the near-duplicate check detects no overlap with the training bundles, at a stated recall;
 - studies fixed before their first look;

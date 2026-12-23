@@ -13,6 +13,7 @@ CIRCUIT-LEARNING — repository foundation
 This checkout's repository foundation is under qualification. Another repository's tests or coverage do not qualify it.
 
 **Not qualified here:**
+
 - an inventory;
 - a grader bundle;
 - a study;
@@ -23,6 +24,7 @@ This checkout's repository foundation is under qualification. Another repository
 ## Maintained scope
 
 **What the Python tools and their tests are enrolled in:**
+
 - Ruff and formatting;
 - strict mypy;
 - native NumPy-style documentation;
@@ -45,6 +47,7 @@ This checkout's repository foundation is under qualification. Another repository
 ## Evidence limits
 
 **A study result's scope.** It holds only for:
+
 - its sealed items;
 - its declared reference;
 - its statistical rule.
@@ -54,6 +57,7 @@ This checkout's repository foundation is under qualification. Another repository
 **A static workflow check:** it is not hosted execution.
 
 **The maintained repository controls do not establish:**
+
 - a model's quality;
 - a model's safety;
 - a release;

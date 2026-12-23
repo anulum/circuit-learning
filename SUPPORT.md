@@ -10,7 +10,7 @@ CIRCUIT-LEARNING — repository foundation
 
 # Support
 
-For questions about project scope, licensing or contributions, contact Miroslav Šotek, ANULUM, at protoscience@anulum.li.
+For questions about project scope, licensing or contributions, contact Miroslav Šotek, ANULUM, at <protoscience@anulum.li>.
 
 The repository foundation is under construction. There is no released package, learning service, installation support commitment or qualified model. Do not rely on planned records for a model, promotion or deployment decision.
 
