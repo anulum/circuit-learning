@@ -53,3 +53,5 @@ Repository foundation and validation tooling are being prepared. There is no rel
 ### Fixed
 
 - Lists inside list items of `docs/ARCHITECTURE.md` show as inner lists on the documentation site.
+
+<!-- releases -->
