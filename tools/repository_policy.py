@@ -194,7 +194,7 @@ CHANGELOG_FRAGMENT = re.compile(
 )
 SELECTED_CONFIGURATION = {
     ".semgrep.yml": "b0afdef747791768fdf0816ab982ca9d45ed59d5993f18e888ee9fe108925da5",
-    "lychee.toml": "81af3be021507a41c08d2b62bb334653a351eace8cd541c2ecd969cd50557e27",
+    "lychee.toml": "477211b1310ad3cfd1d1ab3550ea51c4302c3c32b02a1c063c43f51b1d9a03fc",
     ".vale.ini": "b5c7122d12cdf37893356b5e8965a3c7a2875eebfdeaeb26007cedcc61045002",
     ".vale/styles/House/British.yml": "273d4733c9953c4bbe92e239137fa10886ad9ef6ad2c53a85ee3a916973e804d",
     ".vale/styles/House/Promotional.yml": "d985db3e0eb5fc7aa866acb78eb8f16ee7f5a10f5ef3f5d3440c1469fdada2cd",
