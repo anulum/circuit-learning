@@ -22,7 +22,7 @@ REPOSITORY_NAME = "CIRCUIT-LEARNING"
 LIFECYCLE = "public_repository"
 #: The canonical public remote: the lower-case repository name under the owner account.
 PUBLIC_REMOTE = "https://github.com/anulum/circuit-learning"
-LOCK_SHA256 = "301c0921dbcabc70c74df7f081e5870ba463de3f4d31e78aa777d0b961d23bce"
+LOCK_SHA256 = "be0841a54968f699c6ca6f203082d40d32d299492b8937cd490187ecee848db4"
 MAX_INPUT_BYTES = 1_048_576
 #: The three record schemas this repository plans to own and byte-host, in contract order.
 PLANNED_OWNED_SCHEMA_IDS = (
